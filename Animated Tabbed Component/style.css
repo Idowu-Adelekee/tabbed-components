@@ -1,0 +1,91 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #deeeff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  width: 600px;
+  background-color: #fff;
+  padding: 30px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+
+  .tab_box {
+    position: relative;
+
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 2px solid rgba(229, 229, 299);
+    font-size: 1.8rem;
+    font-weight: 600;
+
+    .tab_btn {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #919191;
+      background: none;
+      border: none;
+      padding: 1.8rem;
+      cursor: pointer;
+    }
+    .tab_btn.active {
+      color: #7360ff;
+    }
+
+    .line {
+      position: absolute;
+      top: 6.2rem;
+      left: 1.7rem;
+      width: 9rem;
+      height: 0.5rem;
+      background-color: #7360ff;
+      border-radius: 1rem;
+      transition: all 0.3s ease-in-out;
+    }
+  }
+
+  .content_box {
+    padding: 20px;
+
+    .content {
+      display: none;
+      animation: moving 0.5s ease;
+    }
+
+    .content.active {
+      display: block;
+    }
+  }
+}
+
+/* Animation */
+@keyframes moving {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+/* Work a little on custom keyframe animation */
